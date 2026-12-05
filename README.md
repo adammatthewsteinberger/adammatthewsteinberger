@@ -2,9 +2,9 @@
 
 # Adam Matthew Steinberger
 
-**Staff Software Engineer — AI platforms, identity, and agent orchestration.** I build the infrastructure that lets AI run inside organizations that have to answer for it: secretless identity, policy-enforced model gateways, and audit trails that hold up to review. I also maintain **[vibey](https://github.com/the-vibey-project/vibey)**, an MIT-licensed conductor that carries a software change from spec to reviewed pull request across a pool of AI coding agents, and loses nothing when one of them fails.
+**Staff Software Engineer — AI platforms, identity, and agent orchestration.** I build the infrastructure that lets AI run inside organizations that have to answer for it: secretless identity, policy-enforced model gateways, and audit trails that hold up to review. I also maintain **[vibey](https://github.com/the-vibey-project/vibey)**, an MIT-licensed conductor that carries a software change from spec to reviewed pull request across a pool of AI coding agents, and loses nothing when one of them fails, and **[engineering-influence](https://github.com/adammatthewsteinberger/engineering-influence)**, which turns an idea into a complete, publish-ready book in about 9 to 12 hours.
 
-[![pip install vibey-engine](https://img.shields.io/pypi/v/vibey-engine?style=flat-square&label=pip%20install%20vibey-engine&color=6f42c1)](https://pypi.org/project/vibey-engine/) [![Research paper](https://img.shields.io/badge/paper-HTML%20%C2%B7%20PDF-0a7ea4?style=flat-square)](https://the-vibey-project.github.io/vibey/main/paper/) [![Fixed-scope projects](https://img.shields.io/badge/freelance-fixed--scope%20projects-9a6700?style=flat-square)](https://vibewithadam.matthewsteinberger.com/freelance) [![Open to Staff+ roles](https://img.shields.io/badge/open%20to-Staff%2B%20roles-1a7f37?style=flat-square)](https://vibewithadam.matthewsteinberger.com/hire-me) [![Résumé (PDF)](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0969da?style=flat-square)](https://github.com/adammatthewsteinberger/resume/raw/main/adam-steinberger-resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-adammatthewsteinberger-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adammatthewsteinberger/)
+[![pip install vibey-engine](https://img.shields.io/pypi/v/vibey-engine?style=flat-square&label=pip%20install%20vibey-engine&color=6f42c1)](https://pypi.org/project/vibey-engine/) [![engineering-influence on PyPI](https://img.shields.io/pypi/v/engineering-influence?style=flat-square&label=engineering-influence&color=b45309)](https://pypi.org/project/engineering-influence/) [![Research paper](https://img.shields.io/badge/paper-HTML%20%C2%B7%20PDF-0a7ea4?style=flat-square)](https://the-vibey-project.github.io/vibey/main/paper/) [![Fixed-scope projects](https://img.shields.io/badge/freelance-fixed--scope%20projects-9a6700?style=flat-square)](https://vibewithadam.matthewsteinberger.com/freelance) [![Open to Staff+ roles](https://img.shields.io/badge/open%20to-Staff%2B%20roles-1a7f37?style=flat-square)](https://vibewithadam.matthewsteinberger.com/hire-me) [![Résumé (PDF)](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0969da?style=flat-square)](https://github.com/adammatthewsteinberger/resume/raw/main/adam-steinberger-resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-adammatthewsteinberger-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adammatthewsteinberger/)
 
 Albany, New York · Greenville, South Carolina · US remote · [adam@matthewsteinberger.com](mailto:adam@matthewsteinberger.com)
 
@@ -68,6 +68,24 @@ Six tracks, in the order I give them my time:
 6. **Industry teams.** Staff+ roles in AI platform, identity, and forward-deployed engineering, including regulated and public-sector work. **[Open to Staff+ roles →](#open-to-staff-roles)**
 
 Tracks 3 to 5 describe what vibey offers, and each claim on those pages links to its source in the repository. I claim no university, government, military, or non-profit customer, partnership, grant, contract, clearance, accreditation, or endorsement for vibey.
+
+## engineering-influence: an idea in, a publish-ready book out
+
+[**engineering-influence**](https://github.com/adammatthewsteinberger/engineering-influence) is a finished, MIT-licensed pipeline that writes a complete book, non-fiction or a novel, with nobody in the loop. It takes about 9 to 12 hours per book and hands back the files Amazon KDP asks for. A free model running on your own machine does the writing by default.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/adammatthewsteinberger/engineering-influence/main/install.sh | sh
+ei book create --kind nonfiction "how to keep herbs alive indoors" --budget-usd 5 --out ./my-book
+```
+
+- **Stations, not one long prompt.** A book moves through a brief, research, an outline, a draft of each chapter, editing passes and typesetting. Each stage writes down what it made, so a crash, a closed laptop or a provider at capacity costs nothing: `--resume` starts at the next stage and never pays for a finished one twice.
+- **Claims are checked in code.** A non-fiction claim stays as written only when a page the pipeline read quotes support for it word for word. Unsupported claims are softened or removed and listed in the quality report. Scripture quotations are checked against bundled translations, and a novel gets a continuity pass against its story bible.
+- **A real publishing package.** The interior PDF is typeset with LaTeX to KDP's trim and gutter, with an EPUB, an ebook cover, a paperback wrap cut to the exact page count, a listing with seven keywords, and a quality report that passes or fails the book. An optional audiobook phase adds an ACX text export or local narration.
+- **Spend is capped.** A run takes a budget, estimates before it starts, and stops to ask rather than overspend. Exit codes tell a script or an agent exactly what happened.
+- **Six ways in.** CLI, REST API, Python SDK, MCP server, Agent Client Protocol and signed webhooks all sit on one controller layer, and the [agent guide](https://github.com/adammatthewsteinberger/engineering-influence/blob/main/docs/AGENTS_DRIVING.md) lets Claude Code drive a run end to end.
+- **Held to the same bar as vibey.** Released as `engineering-influence` on [PyPI](https://pypi.org/project/engineering-influence/), with architecture decision records, import-linter-enforced layers, a threat model, and a 100% line and branch coverage gate on the core and the SDK.
+
+It does not replace the author. Checks catch a broken file, not a dull chapter, and nothing uploads to KDP for you (KDP has no publishing API), so a person reads the book and uploads it. **[Read the docs](https://github.com/adammatthewsteinberger/engineering-influence/blob/main/docs/GETTING_STARTED.md)** · **[Books and KDP, exactly](https://github.com/adammatthewsteinberger/engineering-influence/blob/main/docs/BOOKS_AND_KDP.md)**
 
 ## Fixed-scope projects, built from work already delivered
 
