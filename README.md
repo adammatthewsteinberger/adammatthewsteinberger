@@ -1,60 +1,63 @@
-<a href="https://github.com/the-vibey-project/vibey"><img src="assets/banner.png" width="100%" alt="vibey — open-source multi-agent software delivery. pip install vibey-engine. Contributors welcome."></a>
+<a href="https://github.com/the-vibey-project/vibey"><img src="assets/banner.png" width="100%" alt="vibey: your AI principal software engineer. pip install vibey-engine. Contributors welcome."></a>
 
 # Adam Matthew Steinberger
 
-**Staff Software Engineer — AI platforms, identity, and agent orchestration.** I build the infrastructure that lets AI run inside organizations that have to answer for it: secretless identity, policy-enforced model gateways, and audit trails that hold up to review. I also maintain **[vibey](https://github.com/the-vibey-project/vibey)**, an MIT-licensed conductor that carries a software change from spec to reviewed pull request across a pool of AI coding agents, and loses nothing when one of them fails, and **[engineering-influence](https://github.com/the-vibey-project/engineering-influence)**, which turns an idea into a complete, publish-ready book in about 9 to 12 hours, and **[arcadia](https://github.com/the-vibey-project/arcadia)**, the engine behind my course site, [Learn with Adam](https://learnwithadam.matthewsteinberger.com).
+**Staff Software Engineer — AI platforms, identity, and agent orchestration.** I build the infrastructure that lets AI run inside organizations that have to answer for it: secretless identity, policy-enforced model gateways, and audit trails that hold up to review. I also maintain **[vibey](https://github.com/the-vibey-project/vibey)**, a free and open-source AI principal software engineer: a copilot for your Claude Code or Codex session that takes work from the first question to reviewed code. I also make **[engineering-influence](https://github.com/the-vibey-project/engineering-influence)**, which turns an idea into a complete, publish-ready book in about 9 to 12 hours, and **[arcadia](https://github.com/the-vibey-project/arcadia)**, the engine behind my course site, [Learn with Adam](https://learnwithadam.matthewsteinberger.com).
 
-[![pip install vibey-engine](https://img.shields.io/pypi/v/vibey-engine?style=flat-square&label=pip%20install%20vibey-engine&color=6f42c1)](https://pypi.org/project/vibey-engine/) [![engineering-influence on PyPI](https://img.shields.io/pypi/v/engineering-influence?style=flat-square&label=engineering-influence&color=b45309)](https://pypi.org/project/engineering-influence/) [![Learn with Adam](https://img.shields.io/badge/Learn%20with%20Adam-first%20chapter%20free-0e7490?style=flat-square)](https://learnwithadam.matthewsteinberger.com) [![Research paper](https://img.shields.io/badge/paper-HTML%20%C2%B7%20PDF-0a7ea4?style=flat-square)](https://the-vibey-project.github.io/vibey/main/paper/) [![Fixed-scope projects](https://img.shields.io/badge/freelance-fixed--scope%20projects-9a6700?style=flat-square)](https://vibewithadam.matthewsteinberger.com/freelance) [![Open to Staff+ roles](https://img.shields.io/badge/open%20to-Staff%2B%20roles-1a7f37?style=flat-square)](https://vibewithadam.matthewsteinberger.com/hire-me) [![Résumé (PDF)](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0969da?style=flat-square)](https://github.com/adammatthewsteinberger/resume/raw/main/adam-steinberger-resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-adammatthewsteinberger-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adammatthewsteinberger/)
+[![pip install vibey-engine](https://img.shields.io/pypi/v/vibey-engine?style=flat-square&label=pip%20install%20vibey-engine&color=6f42c1)](https://pypi.org/project/vibey-engine/) [![engineering-influence on PyPI](https://img.shields.io/pypi/v/engineering-influence?style=flat-square&label=engineering-influence&color=b45309)](https://pypi.org/project/engineering-influence/) [![Learn with Adam](https://img.shields.io/badge/Learn%20with%20Adam-first%20chapter%20free-0e7490?style=flat-square)](https://learnwithadam.matthewsteinberger.com) [![Research paper](https://img.shields.io/badge/paper-HTML%20%C2%B7%20PDF-0a7ea4?style=flat-square)](https://the-vibey-project.github.io/vibey/main/paper/) [![Fixed-scope projects](https://img.shields.io/badge/freelance-fixed--scope%20projects-9a6700?style=flat-square)](https://vibewithadam.matthewsteinberger.com/freelance) [![Open to Staff+ roles](https://img.shields.io/badge/open%20to-Staff%2B%20roles-1a7f37?style=flat-square)](https://vibewithadam.matthewsteinberger.com/hire-me) [![Résumé (PDF)](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0969da?style=flat-square)](https://github.com/adammatthewsteinberger/resume/raw/HEAD/adam-steinberger-resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-adammatthewsteinberger-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adammatthewsteinberger/)
 
 Albany, New York · Greenville, South Carolina · US remote · [adam@matthewsteinberger.com](mailto:adam@matthewsteinberger.com)
 
 **Find your way in:** [FOSS developers](#contribute) · [freelancers](#fixed-scope-projects-built-from-work-already-delivered) · [universities and academia](#who-this-is-for) · [governments and militaries](#who-this-is-for) · [non-profit orgs](#who-this-is-for) · [industry teams](#open-to-staff-roles)
 
-## vibey & krypton: the free, sovereign alternative to Claude Code and Codex
+## vibey: your AI principal software engineer
 
-Paid coding assistants leave you trapped behind recurring subscriptions, opaque cloud telemetry, and vendor guardrails—while still producing fragile code that requires constant babysitting. vibey and its **krypton** interfaces are built to supersede closed tools like Claude Code and OpenAI Codex with a completely free, open-source, and sovereign environment for everyone.
-
-Driven by local open-weight models (with the sovereign default `gpt-oss-20b-heretic-v2` via Ollama) and governed by an append-only ledger, vibey enforces the discipline of a principal software engineer: sharp spec-first decomposition, 100% branch-coverage merge gates, and provable verification rather than disposable, unverified boilerplate.
+AI coding agents write code fast. Shipping it well still takes an engineer. vibey is that engineer: free, open source, and a copilot for the Claude Code or Codex session you already use. It asks first, builds in isolation, checks its work, and leaves the last word to you. Version 1.0.1, released in December 2026, is the first stable release.
 
 ```bash
-uv tool install vibey-engine   # or: pipx install vibey-engine / pip install vibey-engine
-vibey doctor                   # checks your engines, local PostgreSQL, and the ledger guard
+curl -fsSL https://raw.githubusercontent.com/the-vibey-project/vibey/main/scripts/install.sh | sh -s -- --full
+vibey doctor    # says what is ready and what still needs you
+vibey connect   # plugs vibey into the assistant you already use
 ```
 
-Python 3.12+ and PostgreSQL 14+ on macOS or Linux. `vibey install --postgres` sets up a local database if you don't have one, and each engine still needs its own vendor CLI and credentials, which `vibey doctor` checks.
+macOS or Linux. The installer sets up vibey, PostgreSQL, RabbitMQ and a local model of roughly 12 GB, and takes about 15 minutes plus the download. Prefer to place each part yourself? Start from `uv tool install 'vibey-engine[hub]'` and the [install guide](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/install.md).
 
-- **Zero subscription cost, zero gatekeeping.** Run completely local, free, and unrestricted on your own silicon—no vendor credits or tokens required. Paid engines (Claude Code, OpenAI Codex) remain supported as opt-in runners when you want them.
-- **Principal-grade delivery over fragile code.** Automated test suites, strict layer boundaries, and deterministic verification ensure you receive production-grade architecture, not ungrounded code snippets.
-- **Nothing is lost when an agent dies.** Every decision, finding and handoff is a row in an append-only PostgreSQL ledger, and workers claim jobs under `FOR UPDATE SKIP LOCKED` leases. In the chaos test, 8 workers ran 500 jobs with 20% killed mid-job. None were lost and none ran twice.
-- **The record can't be quietly rewritten.** The database itself refuses every update and delete on the ledger, and a SHA-256 hash chain over its events makes any edit visible.
-- **Handoffs are checked, not trusted.** Work moving from one engine to another must pass a model-free no-loss check, or it retries, escalates, or parks for a person.
-- **A human decision is a record, not a blocked terminal.** Approval gates are rows in the ledger and parked jobs, so nothing sits waiting on stdin.
-- **Held to gates it can't talk its way past.** Each code layer needs 100% branch coverage to merge, every hard call is argued in an architecture decision record, and releases publish to PyPI through trusted publishing with no stored token.
+Then say it in one sentence: *"use vibey to build me a mobile app for ordering pizza online."* The [one-sentence guide](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/say-it-in-one-sentence.md) shows what happens next.
+
+- **It asks before it builds.** vibey questions you until the specification is testable, then plans the work. Nothing is built until you accept the design.
+- **It builds in isolation.** Each piece gets its own git worktree. vibey runs the checks, repairs what fails, and puts the result on an integration branch, never on your main branch.
+- **Nothing is lost when an agent dies.** Every decision, finding and handoff is a row in an append-only PostgreSQL ledger, and workers claim jobs under `FOR UPDATE SKIP LOCKED` leases. The chaos test gives 8 workers 500 jobs, abandons about one claim in five, and passes only if no job is lost and none is committed twice.
+- **The record can't be quietly rewritten.** The database refuses every update and delete on the ledger, and a SHA-256 hash chain over its events makes any edit visible.
+- **You choose the model.** The default engine is the Claude Code CLI, on your own account; Codex is the other paid engine. A local model (GPT-OSS 20B on Ollama) is opt-in: [switch it on](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/local-models-ollama.md) and build work goes to it first, at no cost per token. It needs 24 GB of memory and is slower and weaker than the paid engines.
+- **You set the spending cap.** There is none by default. Add `--max-cycle-dollars` and vibey stops for your answer before it starts another session past the cap.
+- **It is held to its own gates.** Eight of vibey's nine code layers must keep 100% branch coverage (the terminal interface is the exception), every hard call is argued in an architecture decision record, and releases publish to PyPI through trusted publishing with no stored token.
+
+One limit worth knowing first: the full pipeline was validated live on an earlier set of engines, and that run has not been repeated on today's. The README lists [the rest](https://github.com/the-vibey-project/vibey#limits).
 
 **Read the design before the code:** [research paper](https://the-vibey-project.github.io/vibey/main/paper/) ([PDF](https://the-vibey-project.github.io/vibey/main/paper.pdf)) · [documentation book](https://the-vibey-project.github.io/vibey/main/) ([PDF](https://the-vibey-project.github.io/vibey/main/book.pdf)) · [architecture decisions](https://github.com/the-vibey-project/vibey/tree/develop/docs/architecture/decisions)
 
 | One install, the whole family | What it does |
 |---|---|
-| [Conductor](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey) | The six-phase delivery machine: design, build, review, and opt-in deployment. CLI and TUI. |
-| [Engine runners](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_runners) | `claudeloop` and `codexloop` for the paid agents, `gptossloop` (the sovereign default) and `qwenloop` for local open-weight models. Each one tells an exhausted rate-limit window apart from exhausted credits and resumes across usage windows. |
-| [`vibey-gh`](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_tools/gh) | Release automation for any GitHub repository: provenance, exact-head AI review, a merge train, and branch promotion. This profile repo runs it, pinned to the current `vibey-engine` release. |
-| [`vibey-skills`](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_tools/skills) | A Claude Code plugin marketplace of Agent Skills in which every claim cites its source. |
-| [`vibey-bootstrap`](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey_tools/bootstrap) | Azure, telemetry, configuration and Service Bus foundations, solved once. |
+| [vibey](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey) | The engineer itself: design, build, review, and opt-in deployment, from a chat, an editor or the command line. |
+| [Engines](https://github.com/the-vibey-project/vibey/tree/develop/src/vibey/domain) | `claudeloop` (Claude Code, the default) and `codexloop` for the paid agents; `gptossloop` and `qwenloop` for local open-weight models, both opt-in. Each one tells an exhausted rate-limit window apart from exhausted credits. |
+| [`vibey-gh`](https://github.com/the-vibey-project/vibey/tree/develop/docs/gh) | Release automation for any GitHub repository: provenance, exact-head AI review, a merge train, and branch promotion. This profile repo runs it. |
+| [`vibey-skills`](https://github.com/the-vibey-project/vibey/tree/develop/plugins) | A Claude Code plugin marketplace of Agent Skills in which every claim cites its source. |
+| [`vibey-bootstrap`](https://github.com/the-vibey-project/vibey/tree/develop/docs/bootstrap) | Azure, telemetry, configuration and Service Bus foundations, solved once. |
 
-You don't have to live in the terminal. The **krypton** apps are the interface for everyone who isn't: [desktop builds](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/downloads.md) for Linux and Apple-silicon macOS, Android, iOS, the web, and a VS Code extension. Add them with `pip install krypton-app`, or take a ready-built file from the [downloads page](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/downloads.md).
+You don't have to live in the terminal. `vibey connect` works with Claude Code, Claude Desktop, Codex, Cursor, VS Code, Gemini CLI and Zed, and the questions come to you in that chat. Accepting the design and answering anything about money stay on your own computer.
 
 ### Contribute
 
 The project is small enough that one good pull request gets noticed. The CI gates handle formatting, coverage and layering, so review can stay on your design.
 
 1. **Say hello or ask anything** in [Discussions](https://github.com/the-vibey-project/vibey/discussions). No question is too basic.
-2. **Pick something from the [open issues](https://github.com/the-vibey-project/vibey/issues).** Two good places to start: [Fedora support](https://github.com/the-vibey-project/vibey/issues/1188) and [new skills for vibey-skills](https://github.com/the-vibey-project/vibey/issues/1218). Comment before you start anything large, so we can agree on the shape first.
-3. **Set up with the [contributing guide](https://github.com/the-vibey-project/vibey/blob/develop/CONTRIBUTING.md):** `uv sync`, two hook installs, and a local PostgreSQL. The [first-hour walkthrough](https://github.com/the-vibey-project/vibey/blob/develop/CONTRIBUTING.md#your-first-hour) goes command by command, from clone to pull request. CI runs the same gates you run locally.
+2. **Pick something from the [open issues](https://github.com/the-vibey-project/vibey/issues).** Reports from a real project are the most useful ones: take something you care about from the first question to the review and say where it broke. Comment before you start anything large, so we can agree on the shape first.
+3. **Set up with the [contributing guide](https://github.com/the-vibey-project/vibey/blob/develop/CONTRIBUTING.md):** fork, clone, then `uv run --extra dev vibey-gh setup` installs the dependencies and hooks and checks your local PostgreSQL. The [first-hour walkthrough](https://github.com/the-vibey-project/vibey/blob/develop/CONTRIBUTING.md#your-first-hour) goes command by command, from clone to pull request. A push runs the tests your change can affect; CI runs the full set.
 4. **Open a pull request against `develop`.** Use Conventional Commits; the provenance hook adds the trailer for you.
 
 Rather talk first? Email me or start at **[/join-me](https://vibewithadam.matthewsteinberger.com/join-me)**. Contributors in Albany, in Greenville, and anywhere in the US are welcome, and I'm glad to pair on a first change.
 
-Also mine, and deliberately not serious: **[clippy-pet](https://github.com/adammatthewsteinberger/clippy-pet)**, an animated paperclip for the ChatGPT desktop app and Codex CLI.
+Also mine, and deliberately not serious: **[clippy-pet](https://github.com/the-vibey-project/clippy-pet)**, an animated paperclip for the ChatGPT desktop app and Codex CLI.
 
 ## Who this is for
 
@@ -63,8 +66,8 @@ Six tracks, in the order I give them my time:
 1. **FOSS developers.** Help build vibey: clone it, run the gates, pick an issue, and open a pull request against `develop`. **[Start with Contribute →](#contribute)**
 2. **Freelancers.** Fixed-scope packages built from work already delivered, and tooling to deliver for your own clients. **[See the packages →](#fixed-scope-projects-built-from-work-already-delivered)**
 3. **Universities and academia.** A research paper that states the model formally, the whole documentation as a book, a citation file, and open-licensed code to reproduce, teach with, and extend. **[The paper and the book →](https://vibewithadam.matthewsteinberger.com/join-me#academia)**
-4. **Governments and militaries.** Local models by preference, an append-only ledger you can audit, provenance on every commit, and review bound to the exact code it examined. **[What vibey offers →](https://vibewithadam.matthewsteinberger.com/join-me#governments)**
-5. **Non-profit orgs.** MIT licensed with nothing to subscribe to, local models by preference so the bill does not hinge on one vendor, your own hardware, and an append-only ledger that can answer to a board or a funder. **[What vibey offers nonprofits →](https://vibewithadam.matthewsteinberger.com/join-me#nonprofits)**
+4. **Governments and militaries.** An append-only ledger you can audit, provenance on every commit, review bound to the exact code it examined, and a local model you can switch on to keep model calls on your own hardware. **[What vibey offers →](https://vibewithadam.matthewsteinberger.com/join-me#governments)**
+5. **Non-profit orgs.** MIT licensed with nothing to subscribe to, a spending cap you set, a local model you can switch on, your own hardware, and an append-only ledger that can answer to a board or a funder. **[What vibey offers nonprofits →](https://vibewithadam.matthewsteinberger.com/join-me#nonprofits)**
 6. **Industry teams.** Staff+ roles in AI platform, identity, and forward-deployed engineering, including regulated and public-sector work. **[Open to Staff+ roles →](#open-to-staff-roles)**
 
 Tracks 3 to 5 describe what vibey offers, and each claim on those pages links to its source in the repository. I claim no university, government, military, or non-profit customer, partnership, grant, contract, clearance, accreditation, or endorsement for vibey.
