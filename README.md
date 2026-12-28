@@ -31,12 +31,11 @@ curl -fsSL https://raw.githubusercontent.com/the-vibey-project/vibey/main/script
 This sets up vibey, PostgreSQL, RabbitMQ and a local model. Allow about 15 minutes, plus a download of roughly 12 GB. The
 [install guide](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/install.md) shows how to skip parts.
 
-Next, `vibey doctor` says what still needs you, and `vibey connect` plugs vibey into your assistant. After that, one
-sentence starts a project:
+Next, `vibey doctor` says what still needs you. Then follow
+[Say it in one sentence](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/say-it-in-one-sentence.md): it sets your projects folder, connects vibey to your assistant, and starts a
+project from one sentence:
 
 > use vibey to build me a mobile app for ordering pizza online
-
-[Say it in one sentence](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/say-it-in-one-sentence.md) shows each step.
 
 **What it does differently**
 
@@ -53,8 +52,8 @@ sentence starts a project:
 
 **Know these two things first**
 
-- **There is no spending cap until you set one.** Add `--max-cycle-dollars`, and vibey asks you before it starts another
-  session past the cap.
+- **There is no spending cap until you set one.** [Set it](https://github.com/the-vibey-project/vibey/blob/develop/docs/guides/outcomes/cap-agent-spending.md) before you accept a design. vibey then asks you
+  before it starts another session past the cap.
 - **The full pipeline ran live on an earlier set of engines.** That run has not been repeated on today's. The README lists
   [every limit](https://github.com/the-vibey-project/vibey#limits).
 
